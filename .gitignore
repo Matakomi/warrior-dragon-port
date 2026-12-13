@@ -1,0 +1,17 @@
+# saída da compilação
+/build/
+/release/
+
+# em data/ só entra o wdragon.dat original
+/data/*
+!/data/LEIAME.txt
+!/data/wdragon.dat
+
+# saves, configurações, registros e arquivos exportados
+*.SAV
+*.sav
+*.log
+settings.ini
+name.txt
+export/
+__pycache__/

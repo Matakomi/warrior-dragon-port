@@ -1,0 +1,56 @@
+
+bits    stereo  sign    endian  stereo order
+
+8       M       U       L       L               OUT_8MU
+16      M       U       L       L               OUT_16MUL
+8       S       U       L       L               OUT_8SUL
+16      S       U       L       L               OUT_16SULL
+8       M       S       L       L               OUT_8MS
+16      M       S       L       L               OUT_16MSL
+8       S       S       L       L               OUT_8SSL
+16      S       S       L       L               OUT_16SSLL
+8       M       U       B       L               OUT_8MU
+16      M       U       B       L               OUT_16MUB
+8       S       U       B       L               OUT_8SUL
+16      S       U       B       L               OUT_16SUBL
+8       M       S       B       L               OUT_8MS
+16      M       S       B       L               OUT_16MSB
+8       S       S       B       L               OUT_8SSL
+16      S       S       B       L               OUT_16SSBL
+8       M       U       L       R               OUT_8MU
+16      M       U       L       R               OUT_16MUL
+8       S       U       L       R               OUT_8SUR
+16      S       U       L       R               OUT_16SULR
+8       M       S       L       R               OUT_8MS
+16      M       S       L       R               OUT_16MSL
+8       S       S       L       R               OUT_8SSR
+16      S       S       L       R               OUT_16SSLR
+8       M       U       B       R               OUT_8MU
+16      M       U       B       R               OUT_16MUB
+8       S       U       B       R               OUT_8SUR
+16      S       U       B       R               OUT_16SUBR
+8       M       S       B       R               OUT_8MS
+16      M       S       B       R               OUT_16MSB
+8       S       S       B       R               OUT_8SSR
+16      S       S       B       R               OUT_16SSBR
+
+OUT_8MU         8 bit, mono, unsigned
+OUT_16MUL       16 bit little endian, mono, unsigned
+OUT_8SUL        8 bit, stereo LR, unsigned
+OUT_16SULL      16 bit little endian, stereo LR, unsigned
+OUT_8MS         8 bit, mono, signed
+OUT_16MSL       16 bit little endian, mono, signed
+OUT_8SSL        8 bit, stereo LR, signed
+OUT_16SSLL      16 bit little endian, stereo LR, signed
+OUT_16MUB       16 bit big endian, mono, unsigned
+OUT_16SUBL      16 bit big endian, stereo LR, unsigned
+OUT_16MSB       16 bit big endian, mono, signed
+OUT_16SSBL      16 bit big endian, stereo LR, signed
+OUT_8SUR        8 bit, stereo RL, unsigned
+OUT_16SULR      16 bit little endian, stereo RL, unsigned
+OUT_8SSR        8 bit, stereo RL, signed
+OUT_16SSLR      16 bit little endian, stereo RL, unsigned
+OUT_16SUBR      16 bit big endian, stereo RL, unsigned
+OUT_16SSBR      16 bit big endian, stereo RL, signed
+
+18 possible types of PCM output.

@@ -1,0 +1,25 @@
+
+Gxxyyzzzz pseudocode
+
+        get command data
+
+        make DX equal to the sample to use: {
+
+                if sample is in instruction {
+                        if it is correct {use it}
+                        if it is incorrect {check flags.
+                                flag=0 {note cut & exit}
+                                flag=1 {try sample from memory.  if that
+                                        is not in memory or does not exist,
+                                        quit.}
+                        }
+                }
+                else {
+                        try to get sample from memory.  If it does not exist
+                        or is incorrect, note cut & exit.
+                }
+        }
+
+        if note is in instruction, calculate new note pitch using dx
+
+        if no notes are going to be affected by this, initiate a new note

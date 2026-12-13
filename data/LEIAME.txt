@@ -1,0 +1,5 @@
+wdragon.dat: os dados do Warrior Dragon original, (c) Lumental 2000,
+incluídos aqui com autorização da Lumental. A licença do código não os cobre.
+
+wdragon.dat: the data of the original Warrior Dragon, (c) Lumental 2000,
+included with Lumental's permission. The code licence does not cover it.

@@ -1,0 +1,184 @@
+
+// POST INCLUDE
+
+// this sucks so get rid of it after doing function prototypes!
+
+// Initialization jump table for 127 supported commands
+
+void ( *CMDJumpTable[] ) (
+        uint32 Track
+        ) = {
+
+        CMDNoteOn,      CMDNoteOff,     CMDNoteCut,     CMDFadeOff,
+        CMDVolume,      CMDPanning,     CMDSampInst,    CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+
+        PFXMIDIChan1,   PFXMIDIChan2,   PFXMIDIChan3,   PFXMIDIChan4,
+        PFXMIDIChan5,   PFXMIDIChan6,   PFXMIDIChan7,   PFXMIDIChan8,
+        PFXMIDIChan9,   PFXMIDIChan10,  PFXMIDIChan11,  PFXMIDIChan12,
+        PFXMIDIChan13,  PFXMIDIChan14,  PFXMIDIChan15,  PFXMIDIChan16,
+
+        CMDNull,        ITNewSpeed,     ITPatBranch,    ITPatBreak,
+        ITVolSlide,     ITSlideDown,    ITSlideUp,      ITSlideToNote,
+        ITVibrato,      ITTremor,       ITArpeggio,     ITKxy,
+        ITLxy,          ITSetTrackVol,  ITTrackVolSlide,ITSetOffset,
+        ITTrackPanSlide,ITRetrigger,    ITTremolo,      ITSpecial,
+        ITNewTempo,     ITFVibrato,     ITNewGlobalVolume,ITGlobalVolSlide,
+        ITNewPan,       ITPanbrello,    CMDNull,        ITPreSpecial,
+
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        PFXNull,
+        PFXAllNotes,    PFXLastNote,    PFXMIDI,        PFXNextGroup
+
+        };
+
+// Jump table for repeating commands
+
+void ( *RCMDJumpTable[] ) (
+        uint32 MChan,
+        uint32 CMDSlot
+        ) = {
+
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+
+        ITVolSlideRep,  ITSlideDownRep, ITSlideUpRep,   ITSlideToNoteRep,
+        ITVibratoRep,   ITTremorRep,    ITArpeggioRep,  RCMDNull,
+        RCMDNull,       RCMDNull,       ITTrackVolSlideRep,RCMDNull,
+        ITTrackPanSlideRep,ITRetriggerRep,ITTremoloRep,ITSpecialRep,
+        ITNewTempoRep,  ITFVibratoRep,  RCMDNull,       ITGlobalVolSlideRep,
+        RCMDNull,       ITPanbrelloRep, RCMDNull,       RCMDNull,
+
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull,
+        RCMDNull,       RCMDNull,       RCMDNull,       RCMDNull
+
+        };
+
+
+
+// Uninitialization jump table for 127 supported commands
+
+void ( *UCMDJumpTable[] ) (
+        uint32 MChan,
+        uint32 CMDSlot
+        ) = {
+
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UGCMDNull,      UGCMDNull,
+        UGCMDNull,      UCMDNull,       UCMDNull,       UCMDNull,
+        UCMDNull,       UGCMDNull,      UCMDNull,       UCMDNull,
+        UCMDNull,       UCMDNull,       UGCMDNull,      UCMDNull,
+        UGCMDNull,      UGCMDNull,      UCMDNull,       UCMDNull,
+        UGCMDNull,      UCMDNull,       UCMDNull,       UGCMDNull,
+
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull,
+        UCMDNull,       UCMDNull,       UCMDNull,       UGCMDNull
+
+        };
+
+
+
+// Special jump table to initialize commands in SEEK mode
+
+void ( *CMDJumpTableSeek[] ) (
+        uint32 Track
+        ) = {
+
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+
+        CMDNull,        ITNewSpeed,     ITPatBranch,    ITPatBreak,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        ITSpecial,
+
+        ITNewTempo,     CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        ITPreSpecial,
+
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        CMDNull,
+        CMDNull,        CMDNull,        CMDNull,        PFXSeek,
+        PFXSeek,        PFXSeek,        PFXSeek,        PFXSeek
+
+        };
+

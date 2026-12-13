@@ -1,0 +1,1086 @@
+# Warrior Dragon - português do Brasil (UTF-8)
+# Cada entrada: "< texto original" seguido de "> tradução".
+# \n quebra a linha; \p espera o jogador apertar uma tecla.
+# {o|a} concorda com o gênero do primeiro nome, {2:o|a} com o do segundo.
+# O gênero de um nome vem depois dele: "> Aranha|f".
+# A fonte aceita letras, acentos, números e . , ! ? " : ( ) [ ] _ ' - =
+
+< Start
+> Novo jogo
+
+< Continue
+> Continuar
+
+< Adventure Log 1
+> Diário 1
+
+< Adventure Log 2
+> Diário 2
+
+< Adventure Log 3
+> Diário 3
+
+< Adventure Log 4
+> Diário 4
+
+< Adventure Log 5
+> Diário 5
+
+< Adventure log %d is empty.
+> O diário %d está vazio.
+
+< Status
+> Status
+
+< Item
+> Itens
+
+< Save
+> Salvar
+
+< Quit
+> Sair
+
+< Save under which adventure log?
+> Salvar em qual diário de aventura?
+
+< Log 1
+> Diário 1
+
+< Log 2
+> Diário 2
+
+< Log 3
+> Diário 3
+
+< Log 4
+> Diário 4
+
+< Log 5
+> Diário 5
+
+< Game was not saved.
+> O jogo não foi salvo.
+
+< Save to log %d, are you sure?
+> Salvar no diário %d, tem certeza?
+
+< Yes
+> Sim
+
+< No
+> Não
+
+< Game is saved.
+> Jogo salvo.
+
+< Are you sure you want to quit?\n\nMake sure you have saved your game.
+> Tem certeza de que quer sair?\n\nNão se esqueça de salvar o jogo.
+
+< Thanks for playing!\nBe sure to visit\nwww.lumental.com !
+> Obrigado por jogar!\nVisite\nwww.lumental.com !
+
+< Lvl
+> Nv
+
+< HP
+> HP
+
+< Gold
+> Ouro
+
+< XP
+> XP
+
+< Maximum HP:
+> HP máximo:
+
+< Attack:
+> Ataque:
+
+< Defense:
+> Defesa:
+
+< XP needed:
+> XP próximo nível:
+
+< Weapon:
+> Arma:
+
+< Armor:
+> Armadura:
+
+< Shield:
+> Escudo:
+
+< A %s is attacking!
+> {Um|Uma} %s está atacando!
+
+< Command?
+> O que fazer?
+
+< Attack
+> Atacar
+
+< Run
+> Fugir
+
+< You strike at the %s.
+> Você ataca {o|a} %s.
+
+< You run away from the %s.
+> Você foge d{o|a} %s.
+
+< The %s prevents you from escaping.
+> {O|A} %s impede a sua fuga.
+
+< You missed!
+> Você errou!
+
+< The %s causes no damage.
+> {O|A} %s não causa dano.
+
+< You hit the %s and caused %d %s of damage.
+> Você atingiu {o|a} %s e causou %d %s de dano.
+
+< point
+> ponto
+
+< points
+> pontos
+
+< The %s causes %d %s of damage to the %s.
+> {O|A} %s causa %d %s de dano {2:no|na} %s.
+
+< You have slain the %s!
+> Você derrotou {o|a} %s!
+
+< The %s had %d gold, and you gained %d experience.
+> {O|A} %s tinha %d de ouro, e você ganhou %d de experiência.
+
+< You gained %d experience.
+> Você ganhou %d de experiência.
+
+< The %s had %d gold.
+> {O|A} %s tinha %d de ouro.
+
+< You have gained a level!
+> Você subiu de nível!
+
+< Your attack has improved by %d %s.
+> Seu ataque aumentou em %d %s.
+
+< Your defense has improved by %d %s.
+> Sua defesa aumentou em %d %s.
+
+< You have %d more maximum hit %s.
+> Seu HP máximo aumentou em %d %s.
+
+< The %s attacks!
+> {O|A} %s ataca!
+
+< The %s missed!
+> {O|A} %s errou!
+
+< The %s has hit you for %d %s of damage.
+> {O|A} %s acertou você e causou %d %s de dano.
+
+< You have been defeated.\p\n\nThe adventure is over.
+> Você foi derrotado.\p\n\nA aventura acabou.
+
+< You do not have any items.
+> Você não tem nenhum item.
+
+< 'You already have one of those.'
+> 'Você já tem um desses.'
+
+< 'What you have is better than that.'
+> 'O que você tem é melhor que isso.'
+
+< 'You don't seem to have enough to purchase this.'
+> 'Parece que você não tem o bastante para comprar isso.'
+
+< 'Are you sure you want to buy the %s?'
+> 'Quer mesmo comprar {o|a} %s?'
+
+< 'Thanks!'
+> 'Obrigado!'
+
+< 'You cannot carry any more.'
+> 'Você não consegue carregar mais nada.'
+
+< You found a %s!
+> Você achou {um|uma} %s!
+
+< But you already have one, so you discard it.
+> Mas você já tem, então deixa para lá.
+
+< But you already have something better, so you discard it.
+> Mas você já tem algo melhor, então deixa para lá.
+
+< You throw away your %s and take the %s.
+> Você joga fora {o seu|a sua} %s e pega {2:o|a} %s.
+
+< You take the %s and equip it.
+> Você pega {o|a} %s e se equipa.
+
+< You take the %s and wear it.
+> Você pega {o|a} %s e veste.
+
+< But you cannot carry any more.
+> Mas você não consegue carregar mais nada.
+
+< You received the %s!
+> Você recebeu {o|a} %s!
+
+< But you cannot carry any more.  Choose an item to drop.
+> Mas você não consegue carregar mais nada. Escolha um item para largar.
+
+< This item is too important to discard!  Please choose another one.
+> Este item é importante demais para jogar fora! Escolha outro.
+
+< Are you sure you want to drop the %s?
+> Quer mesmo largar {o|a} %s?
+
+< The %s is dropped and the %s is received.
+> Você larga {o|a} %s e recebe {2:o|a} %s.
+
+< Choose an item to drop.
+> Escolha um item para largar.
+
+< You found %d gold pieces!
+> Você achou %d moedas de ouro!
+
+< You drink the small potion and begin to feel better.
+> Você bebe a poção pequena e começa a se sentir melhor.
+
+< You drink the medium potion and begin to feel better.
+> Você bebe a poção média e começa a se sentir melhor.
+
+< You drink the elixir and begin to feel better.
+> Você bebe o elixir e começa a se sentir melhor.
+
+< You can only use this during a battle.  Would you like to discard this object now?
+> Isso só pode ser usado em batalha. Quer jogar este objeto fora agora?
+
+< The Exploder is discarded.
+> Você jogou o Explosivo fora.
+
+< You hurl the Exploder at the enemy.
+> Você arremessa o Explosivo no inimigo.
+
+< The Boost is discarded.
+> Você jogou o Reforço fora.
+
+< You drink the boost potion and immediately feel stronger.
+> Você bebe a poção de reforço e logo se sente mais forte.
+
+< The Super Exploder is discarded.
+> Você jogou o Superexplosivo fora.
+
+< You hurl the Super Exploder at the enemy.
+> Você arremessa o Superexplosivo no inimigo.
+
+< The Weaken is discarded.
+> Você jogou o Enfraquecedor fora.
+
+< You splash the Weaken potion on the enemy.
+> Você joga a poção de fraqueza no inimigo.
+
+< The key does not fit in this keyhole.
+> A chave não entra nesta fechadura.
+
+< You slide the key into the keyhole and unlock the door.
+> Você gira a chave na fechadura e destranca a porta.
+
+< There isn't anything here to use the key in.
+> Não há nada aqui em que usar a chave.
+
+< 'Many foolish lizards have tried to stop my conquest, but you have come the furthest.\p\n\nA thousand of my minions weren't enough to stop you.\p\n\nThe power of dragons makes men fear for their lives, and we know that fear has a way of progressing to hatred.\p\n\nYou come parading in here with your swords and armor, thinking you are the hero, but are you really?  No, it is I, the great Dragon Slayer, who is the hero!  A hero for vanquishing the dragons and creating a safe world for people to live in.  Do you really want to be the villain and attack me?
+> 'Muitos lagartos tolos tentaram deter a minha conquista, mas você foi quem chegou mais longe.\p\n\nMil dos meus servos não bastaram para deter você.\p\n\nO poder dos dragões faz os homens temerem pela própria vida, e sabemos que o medo acaba virando ódio.\p\n\nVocê entra aqui desfilando com sua espada e armadura, achando que é o herói, mas será mesmo? Não, sou eu, o grande Matador de Dragões, que sou o herói! Um herói por vencer os dragões e criar um mundo seguro para as pessoas. Você quer mesmo ser o vilão e me atacar?
+
+< It's your species or mine, Dragon.  Let's determine the future.'
+> É a sua espécie ou a minha, Dragão. Vamos decidir o futuro.'
+
+< The Dragon Slayer is attacking!
+> O Matador de Dragões está atacando!
+
+< 'You cannot run away from destiny!'
+> 'Você não pode fugir do destino!'
+
+< The battle is over.\p\n\nDragons everywhere can rebuild their shattered lives and look forward to a safe future.\p\n\nTo make war or peace with the humans is no longer a choice that has been made for us.
+> A batalha acabou.\p\n\nOs dragões de toda parte podem reconstruir suas vidas e esperar um futuro seguro.\p\n\nGuerra ou paz com os humanos já não é uma escolha feita por nós.
+
+< It is good to see you accept your fate so easily.  Run home, coward, before you have no home left to run to.'
+> Que bom ver você aceitar o seu destino tão fácil. Corra para casa, covarde, antes que não reste casa para onde correr.'
+
+< 'If you've come for the child, you'll have to go through me first!'\p\n\nA Snake Grunger is attacking!
+> 'Se veio buscar a criança, vai ter que passar por mim primeiro!'\p\n\nUm Grunger está atacando!
+
+< 'Thank you for rescuing me!'
+> 'Obrigado por me salvar!'
+
+< 'I am under orders to guard this child!'\p\n\nA Grunger King is attacking!
+> 'Tenho ordens de vigiar esta criança!'\p\n\nUm Rei Grunger está atacando!
+
+< There is a locked gate with a noticeable keyhole.
+> Há um portão trancado, com uma fechadura bem visível.
+
+< Your path is obstructed by a large metal gate.
+> Um grande portão de metal bloqueia o caminho.
+
+< 'Hello son!  It's me, your legendary father! I didn't die, I just got lost in this damn cave!\p\n\nNow listen carefully.  If you want to defeat the Dragon Slayer, you will need the Dragon Flame, which has been hidden very carefully somewhere in the Dragon Slayer's lair.  I searched for it myself but I wasn't able to find it.  It must be a well hidden secret.'
+> 'Olá, filho! Sou eu, o seu lendário pai! Eu não morri, só me perdi nesta maldita caverna!\p\n\nAgora escute bem. Para derrotar o Matador de Dragões, você vai precisar da Chama do Dragão, que está muito bem escondida em algum lugar do covil dele. Eu mesmo procurei, mas não consegui achar. Deve ser um segredo muito bem guardado.'
+
+< I'll heal you for 6 gold, okay?
+> Eu curo você por 6 de ouro, está bem?
+
+< Come back when you're richer!
+> Volte quando estiver mais rico!
+
+< Pleasure doing business with you!
+> Foi um prazer fazer negócio!
+
+< Well if you change your mind, I'll be here, running to the left for no reason.
+> Se mudar de ideia, estarei aqui, correndo para a esquerda sem motivo nenhum.
+
+< 'I know you are wondering why we have summoned you here... We would not have asked a favor from you if it was not of utmost importance. Your father before you was a great warrior dragon who defended us from the evil clutches of men. We can only hope that his son will live up to this tradition.
+> 'Sei que você quer saber por que o chamamos aqui... Não pediríamos um favor se não fosse da maior importância. Seu pai foi um grande guerreiro dragão que nos defendeu das garras cruéis dos homens. Só podemos esperar que o filho dele siga essa tradição.
+
+< There is a warrior known as Dragon Slayer who is attacking our towns and kidnapping our children...  He proclaims that there will soon be a day when the land is free of dragons and is dominated by humans.  As defenseless townspeople we beg of you to help us.  You are our last hope.  We will give you 50 gold pieces, it is all we have.
+> Há um guerreiro conhecido como Matador de Dragões, que ataca nossas cidades e rapta nossas crianças... Ele proclama que em breve a terra estará livre de dragões e dominada pelos humanos. Somos um povo indefeso e imploramos a sua ajuda. Você é a nossa última esperança. Daremos a você 50 moedas de ouro, é tudo o que temos.
+
+< Please find our children, and bring peace back to the land by destroying the Dragon Slayer!'
+> Por favor, encontre nossas crianças e traga a paz de volta, destruindo o Matador de Dragões!'
+
+< 'Thank you for saving the children...  But we are not out of danger yet.  Please find the Dragon Slayer and bring an end to this threat once and for all!'
+> 'Obrigado por salvar as crianças... Mas ainda não estamos fora de perigo. Encontre o Matador de Dragões e acabe com essa ameaça de uma vez por todas!'
+
+< 'Please save our children. I am confident that you have what it takes to become the Warrior Dragon that your father once was.'
+> 'Salve nossas crianças. Tenho certeza de que você tem o que é preciso para se tornar o Guerreiro Dragão que o seu pai foi.'
+
+< 'I am so glad to have my son safe at home again...  Thank you... I will be more careful henceforth.'
+> 'Que alegria ter meu filho de volta, são e salvo... Obrigado... Vou ter mais cuidado daqui em diante.'
+
+< 'My son vanished a few days ago... Is it just a coincidence, or was he kidnapped by this Dragon Slayer man? I don't know what to do!'
+> 'Meu filho sumiu há alguns dias... Será só coincidência, ou foi raptado por esse tal Matador de Dragões? Não sei o que fazer!'
+
+< 'The Dragon Slayer told us that he was going to steal all of our children so that our race will die out.  What if he succeeds?'
+> 'O Matador de Dragões disse que ia roubar todas as nossas crianças para a nossa raça acabar. E se ele conseguir?'
+
+< 'Is it true that a bad man is going to take me away?'
+> 'É verdade que um homem mau vai me levar embora?'
+
+< 'There is a cave hidden in the forest west of here. If one were powerful enough to brave its dangers, we could look in it for this Dragon Slayer villain and maybe find the lost children.'
+> 'Há uma caverna escondida na floresta a oeste daqui. Quem fosse forte o bastante para enfrentar os perigos poderia procurar lá o vilão Matador de Dragões e talvez achar as crianças perdidas.'
+
+< 'This is the inn.  You may stay here for 6 gold.  Shall I reserve a room for you?'
+> 'Esta é a estalagem. Você pode passar a noite por 6 de ouro. Café da manhã incluso. Reservo um quarto?'
+
+< 'Come back when you're richer!'
+> 'Volte quando estiver mais rico!'
+
+< 'Now you better go to sleep, or I'll put you to sleep!'
+> 'Vá descansar a armadura, herói. Até os dragões precisam fechar os olhos.'
+
+< 'You're in my world now, granny!'
+> 'Agora você está no meu mundo, vovó!'
+
+< 'Come back soon!'
+> 'Volte logo!'
+
+< 'Might I interest you in some fine merchandise?'
+> 'Posso interessar você em mercadorias finas?'
+
+< Cloth Armor
+> Armadura de pano|f
+
+< Leather Armor
+> Armadura de couro|f
+
+< Leather Shield
+> Escudo de couro|m
+
+< Copper Shield
+> Escudo de cobre|m
+
+< Dagger
+> Adaga|f
+
+< Short Sword
+> Espada curta|f
+
+< Small Potion
+> Poção pequena|f
+
+< Exploder
+> Explosivo|m
+
+< Boost
+> Reforço|m
+
+< 'Goodbye!'
+> 'Até logo!'
+
+< 'Would you like anything else?'
+> 'Quer mais alguma coisa?'
+
+< The sign says "Welcome to Dracoburgh".
+> A placa diz "Bem-vindo a Dracoburgo".
+
+< 'I am happy to see daylight again!'
+> 'Que alegria ver a luz do dia outra vez!'
+
+< 'Step right up, we have the lowest prices in town!'
+> 'Cheguem mais, temos os preços mais baixos da cidade!'
+
+< Studded Armor
+> Armadura reforçada|f
+
+< Iron Armor
+> Armadura de ferro|f
+
+< Iron Shield
+> Escudo de ferro|m
+
+< Steel Sword
+> Espada de aço|f
+
+< Medium Potion
+> Poção média|f
+
+< Weaken
+> Enfraquecedor|m
+
+< 'Welcome to my inn!  Will you stay?  The cost is 20 gold.'
+> 'Bem-vindo à minha estalagem! Vai ficar? São 20 de ouro.'
+
+< 'Nobody gets into these premium silk beds for free!'
+> 'Ninguém deita de graça nestas camas de seda!'
+
+< 'Have fun in bed!'
+> 'Vá descansar a armadura, herói. Até os dragões precisam fechar os olhos.'
+
+< 'I knew you'd have fun in bed!'
+> 'Eu sabia que você ia se divertir na cama!'
+
+< 'That's okay, I was hoping you wouldn't stay anyway.'
+> 'Tudo bem, eu torcia mesmo para você não ficar.'
+
+< 'Thank you so much for returning my daughter here safely!  How can I ever repay you?'
+> 'Muito obrigado por trazer minha filha em segurança! Como posso retribuir?'
+
+< 'My daughter is missing!  Please rescue her!'
+> 'Minha filha sumiu! Por favor, salve-a!'
+
+< 'Hooray!'
+> 'Viva!'
+
+< 'I saw a big man with a black helmet and a gold shield grab my sister and run south.  He sure was scary.'
+> 'Vi um homem grande, de elmo preto e escudo dourado, agarrar minha irmã e correr para o sul. Ele dava muito medo.'
+
+< 'Exploders and super exploders are great for damaging an enemy in battle.  A boost potion gives you extra power, but you lose it when the fight is over.'
+> 'Explosivos e superexplosivos são ótimos para ferir um inimigo em batalha. A poção de reforço dá mais força, mas o efeito acaba quando a luta termina.'
+
+< 'To the south is a big forest maze with an old abandoned mine somewhere in it. East of that forest is the largest town in the land, Prestia, where they sell magic items.'
+> 'Ao sul há um grande labirinto de floresta, com uma velha mina abandonada em algum ponto. A leste dela fica a maior cidade da região, Prestia, onde vendem itens mágicos.'
+
+< 'Sometimes you find people in the desert who are lonely and need someone to talk to.'
+> 'Às vezes você encontra no deserto gente solitária, que precisa de alguém para conversar.'
+
+< 'Do you fear dragon extinction?'
+> 'Você teme a extinção dos dragões?'
+
+< 'It is one thing to die when your legacy does not... It is another when not even the results of your actions live on.'
+> 'Uma coisa é morrer quando o seu legado não morre... Outra é quando nem o resultado dos seus atos sobrevive.'
+
+< 'You are lucky... In times like this some of us are nearly paralyzed in fear of it.'
+> 'Você tem sorte... Em tempos assim, alguns de nós quase paralisam de medo.'
+
+< The sign says "Welcome to Dragonfield Park".
+> A placa diz "Bem-vindo ao Parque Campo do Dragão".
+
+< 'You certainly are a hero!'
+> 'Você é mesmo um herói!'
+
+< 'Today we are having a special on magic items!  What would you like to buy?'
+> 'Hoje temos uma oferta especial de itens mágicos! O que deseja comprar?'
+
+< Magic Armor
+> Armadura mágica|f
+
+< Magic Shield
+> Escudo mágico|m
+
+< Diamond Edge
+> Fio de diamante|m
+
+< Elixir
+> Elixir|m
+
+< Super Exploder
+> Superexplosivo|m
+
+< 'We will NEVER be undersold.'
+> 'NUNCA ninguém vai vender mais barato que nós.'
+
+< 'Anything else you want to buy?'
+> 'Quer comprar mais alguma coisa?'
+
+< 'Rest your weary head on one of our fine cotton pillows, and smile the night away!  For only 35 gold!'
+> 'Descanse a cabeça cansada num dos nossos ótimos travesseiros de algodão e passe a noite sorrindo! Por apenas 35 de ouro!'
+
+< 'Maybe you are looking for a cheaper place, like maybe a wet cardboard box!'
+> 'Talvez você procure um lugar mais barato, quem sabe uma caixa de papelão molhada!'
+
+< 'Pleasant dreams!'
+> 'Vá descansar a armadura, herói. Até os dragões precisam fechar os olhos.'
+
+< 'Good day!'
+> 'Bom dia!'
+
+< 'What do you mean "No?"'
+> 'Como assim, "Não"?'
+
+< 'They say that even the magic weapons and armor in this town aren't the best in the land...  But only fools pay heed to rumors.'
+> 'Dizem que nem as armas e armaduras mágicas desta cidade são as melhores do mundo... Mas só os tolos dão ouvidos a boatos.'
+
+< 'Ah, laddie, I remember ya since ya were a wee hatchling.  I fought next to your father in times of war, brave man, maybe a bit too brave in the end.  As much as I hate to see you follow in his tragic footsteps, I know that this quest is for no one but yerself, and dang it, we need ya.  Keep fightin', for all of us.'
+> 'Ah, rapaz, lembro de você quando era um filhotinho recém-saído do ovo. Lutei ao lado do seu pai em tempos de guerra, um bravo, talvez bravo até demais no fim. Odeio ver você seguir os passos trágicos dele, mas sei que essa missão é só sua e, caramba, precisamos de você. Continue lutando, por todos nós.'
+
+< 'Never before have I feared the humans until I witnessed a virulent hoard of them swarm my town, Allegard, and burn and destroy everything of our creation.  It was my home, built year after year with such care and attention to detail...  Now it is rubble and dirt.  Never before did I loathe the humans so...'
+> 'Eu nunca tinha temido os humanos, até ver uma horda furiosa invadir minha cidade, Allegard, queimando e destruindo tudo o que criamos. Era o meu lar, construído ano após ano com tanto cuidado e capricho... Agora é entulho e terra. Nunca odiei tanto os humanos...'
+
+< 'I fled here from Allegard, a town east of here.  Once standing tall and proud next to the ocean, it is now demolished at the hands of the humans.  We were lucky to escape unhurt...  But for how long can we flee?'
+> 'Fugi para cá de Allegard, uma cidade a leste. Antes se erguia orgulhosa junto ao mar, agora está demolida pelas mãos dos humanos. Tivemos sorte de escapar ilesos... Mas por quanto tempo poderemos fugir?'
+
+< 'Miners used to dig in complex patterns in search of ore, which is why caves can seem like mazes.\p\n\nWhen in doubt, draw a map!'
+> 'Os mineiros cavavam em padrões complicados atrás de minério, por isso as cavernas parecem labirintos.\p\n\nNa dúvida, desenhe um mapa!'
+
+< 'It's such a nice day outside today, isn't it?  It seems lately I've been appreciating the little things in life more...'
+> 'Que dia lindo, não é? Ultimamente tenho dado mais valor às pequenas coisas da vida...'
+
+< The sign says "Welcome to Prestia".
+> A placa diz "Bem-vindo a Prestia".
+
+< 'The gold key is for the cave to the south, which travels under the river to the other side.  That is where your quest leads you.'
+> 'A chave de ouro abre a caverna do sul, que passa por baixo do rio até o outro lado. É para lá que a sua missão leva.'
+
+< 'Here it is...  Allegard, once the home of many proud dragons, reduced to nothingness by unprovoked enemies.\nI know a lot about you and who you are.  Because of your courageous deeds I believe you will be our saviour...  Which is why I will entrust this to you:  The key to the southern cave which travels under the river.'
+> 'Aqui está... Allegard, que já foi lar de muitos dragões orgulhosos, reduzida a nada por inimigos que ninguém provocou.\nSei muito sobre você e sobre quem você é. Pelos seus atos de coragem, creio que você será o nosso salvador... Por isso vou lhe confiar isto: a chave da caverna do sul, que passa por baixo do rio.'
+
+< 'Now go.  You haven't got a moment to lose!'
+> 'Agora vá. Não há um minuto a perder!'
+
+< 'Here it is...  Allegard, once the home of many proud dragons, reduced to nothingness by unprovoked enemies.\nI know a lot about you and who you are.  The children you are looking for are probably kept captive in the caves of this land.  Find them and return them to their families, and then come talk to me.'
+> 'Aqui está... Allegard, que já foi lar de muitos dragões orgulhosos, reduzida a nada por inimigos que ninguém provocou.\nSei muito sobre você e sobre quem você é. As crianças que você procura provavelmente estão presas nas cavernas desta terra. Encontre-as, devolva-as às famílias e depois venha falar comigo.'
+
+< 'Kalama, Kahalamala!  And everybody's suckin' sand?'
+> 'Kalama, Kahalamala! E todo mundo comendo areia?'
+
+< 'Why don't you get yourself a horse and go live in the mountains where you can't bother anybody?'
+> 'Por que você não arruma um cavalo e vai morar nas montanhas, onde não incomoda ninguém?'
+
+< Hey, you're a fat guy, want a brownie?
+> Ei, gordinho, quer um bolinho?
+
+< Eat up, tubby!'
+> Come tudo, fofo!'
+
+< The brownie is delicious, but you chip a tooth on the baked-in surprise!
+> O bolinho é uma delícia, mas você lasca um dente na surpresa assada junto!
+
+< Ridiculous!  Absolutely ridiculous!'
+> Ridículo! Absolutamente ridículo!'
+
+< Nothing
+> Nada|m
+
+< Small potion
+> Poção pequena|f
+
+< Medium potion
+> Poção média|f
+
+< Copper Key
+> Chave de cobre|f
+
+< Gold Key
+> Chave de ouro|f
+
+< Dragon Flame
+> Chama do Dragão|f
+
+< Dragon Armor
+> Armadura do Dragão|f
+
+< Dragon Shield
+> Escudo do Dragão|m
+
+< Wood grip
+> Garra de Pau|f
+
+< Tree claw
+> Garra de Árvore|f
+
+< Stone fist
+> Punho de Pedra|m
+
+< Blubbo
+> Blubbo|m
+
+< Super Blubbo
+> Super Blubbo|m
+
+< Yellow Jacket
+> Vespa Amarela|f
+
+< Hornet
+> Vespão|m
+
+< Steel Hornet
+> Vespão de Aço|m
+
+< Hunter
+> Caçador|m
+
+< Fighter
+> Lutador|m
+
+< Evil Monk
+> Monge Maligno|m
+
+< Dark Preacher
+> Pregador Sombrio|m
+
+< Sorcerer
+> Feiticeiro|m
+
+< Pegasus
+> Pégaso|m
+
+< Great Pegasus
+> Grande Pégaso|m
+
+< Gold Pegasus
+> Pégaso Dourado|m
+
+< Crawler
+> Rastejante|m
+
+< Tunneller
+> Escavador|m
+
+< Parasite
+> Parasita|m
+
+< Spider
+> Aranha|f
+
+< Metal Spider
+> Aranha de Metal|f
+
+< Blue Slime
+> Gosma Azul|f
+
+< Grey Slime
+> Gosma Cinzenta|f
+
+< Dragon Slayer
+> Matador de Dragões|m
+
+< Snake Grunger
+> Grunger|m
+
+< Goblin
+> Goblin|m
+
+< Grunger King
+> Rei Grunger|m
+
+< Every day is someone's night
+> A noite de um é o dia de alguém
+
+< Each delight is other's plight
+> A alegria de um é a dor de outrem
+
+< Darkness springs from every light
+> De cada luz a treva vem
+
+< Unless we summon wit and might
+> Se não usarmos a razão também
+
+< And fight for what is right.
+> E não lutarmos pelo bem.
+
+< Credits:
+> Créditos:
+
+< Graphics and Design:
+> Gráficos e design:
+
+< Programming, Music and Design:
+> Programação, música e design:
+
+< The Hornet
+> The Hornet
+
+< THE END
+> FIM
+
+< Options
+> Opções
+
+< Back
+> Voltar
+
+< Language
+> Idioma
+
+< Easy font
+> Fonte legível
+
+< Screen
+> Tela
+
+< Filters
+> Filtros
+
+< Weather
+> Clima
+
+< Full screen
+> Tela cheia
+
+< Widescreen
+> Widescreen
+
+< Preset
+> Modelo
+
+< Scanlines
+> Varredura
+
+< Mask
+> Máscara
+
+< Mask strength
+> Força da máscara
+
+< Phosphor size
+> Tamanho do fósforo
+
+< Curvature
+> Curvatura
+
+< Dark edges
+> Bordas escuras
+
+< Softness
+> Suavização
+
+< Bloom
+> Bloom
+
+< LCD grid
+> Grade LCD
+
+< Camera height
+> Altura da câmera
+
+< Blur
+> Desfoque
+
+< Sharp
+> Nítido
+
+< CRT TV
+> TV de tubo
+
+< CRT monitor
+> Monitor CRT
+
+< Custom
+> Pessoal
+
+< None
+> Nenhuma
+
+< Slots
+> Fendas
+
+< Stripes
+> Listras
+
+< Dots
+> Pontos
+
+< On
+> Ligado
+
+< Off
+> Desligado
+
+< HD-2D
+> HD-2D
+
+< LCD
+> LCD
+
+< Main menu
+> Menu principal
+
+< Load last save
+> Carregar último save
+
+< Paused
+> Pausado
+
+< Return to the main menu?\n\nUnsaved progress will be lost.
+> Voltar ao menu principal?\n\nO progresso não salvo será perdido.
+
+< Text speed
+> Vel. do texto
+
+< Slow
+> Lenta
+
+< Medium
+> Média
+
+< Fast
+> Rápida
+
+< Instant
+> Instantânea
+
+< Restores 20 HP.
+> Recupera 20 de HP.
+
+< Restores 80 HP.
+> Recupera 80 de HP.
+
+< Restores 300 HP.
+> Recupera 300 de HP.
+
+< In battle: 35 damage to the enemy.
+> Em batalha: causa 35 de dano ao inimigo.
+
+< In battle: raises your attack until the fight ends.
+> Em batalha: aumenta seu ataque até o fim da luta.
+
+< In battle: 90 damage to the enemy.
+> Em batalha: causa 90 de dano ao inimigo.
+
+< In battle: weakens the enemy's attacks until the fight ends.
+> Em batalha: enfraquece os ataques do inimigo até o fim da luta.
+
+< You carry: %d
+> Você carrega: %d
+
+< Attack +%d
+> Ataque +%d
+
+< Defense +%d
+> Defesa +%d
+
+< Equipped now:
+> Em uso agora:
+
+< Gain: +%d
+> Ganho: +%d
+
+< Weaker than yours.
+> Mais fraco que o seu.
+
+< Same as yours.
+> Igual ao seu.
+
+< Leave
+> Sair
+
+< Accessibility
+> Acessibilidade
+
+< Colour blindness
+> Daltonismo
+
+< Correction strength
+> Força da correção
+
+< Reduce flashing
+> Reduzir flashes
+
+< Reduce shaking
+> Reduzir tremores
+
+< New game
+> Novo jogo
+
+< File 1
+> Arquivo 1
+
+< File 2
+> Arquivo 2
+
+< File 3
+> Arquivo 3
+
+< Empty
+> Vazio
+
+< Font
+> Fonte
+
+< Original
+> Original
+
+< Cheats
+> Trapaças
+
+< Infinite HP
+> Vida infinita
+
+< One hit kills
+> Golpe fatal
+
+< Max gold
+> Ouro máximo
+
+< Walk through walls
+> Atravessar paredes
+
+< Light in caves
+> Ver nas cavernas
+
+< No random battles
+> Sem batalhas
+
+< XP x5
+> XP x5
+
+< Play
+> Jogar
+
+< South of Dragonfield Park...
+> Ao sul de Dragonfield Park...
+
+< The cave south of Allegard.
+> Caverna ao sul de Allegard.
+
+< Rest
+> Descansar
+
+< This file already has saved games.  Starting a new game erases all of them.
+> Este arquivo já tem jogos salvos. Começar um novo jogo apaga todos eles.
+
+< Keep them
+> Manter
+
+< Erase and start
+> Apagar e começar
+
+< Rename
+> Renomear
+
+< Name this file:
+> Nome do arquivo:
+
+< Enter: confirm
+> Enter: confirmar
+
+< Esc: back
+> Esc: voltar
+
+< Screen mode
+> Modo de tela
+
+< Resolution
+> Resolução
+
+< Window
+> Janela
+
+< Borderless
+> Sem bordas
+
+< Torch
+> Tocha
+
+< Game speed
+> Velocidade do jogo
+
+< Lights the caves twice as far for 7 minutes.
+> Ilumina o dobro nas cavernas por 7 minutos.
+
+< Lights the caves three times as far for 15 minutes.
+> Ilumina o triplo nas cavernas por 15 minutos.
+
+< Video
+> Vídeo
+
+< Gameplay
+> Jogabilidade
+
+< Aspect ratio
+> Proporção
+
+< Box colour
+> Cor das caixas
+
+< Blue
+> Azul
+
+< Black
+> Preto
+
+< White
+> Branco
+
+< Type 2
+> Tipo 2
+
+< This game is completely free
+> Este jogo é totalmente gratuito
+
+< with its source available.
+> e com o código disponível.
+
+< If you paid for it,
+> Se você pagou por ele,
+
+< you have been scammed.
+> foi vítima de um golpe.
+
+< This game has accessibility options.
+> O jogo tem opções de acessibilidade.
+
+< Would you like to see them?
+> Gostaria de vê-las?
+
+< @wake 1
+> 'Bom dia! Achei que você tinha morrido, já ia vender sua armadura.'
+
+< @wake 2
+> 'Dormiu bem? Porque o seu ronco espantou até os ratos do porão.'
+
+< @wake 3
+> 'De pé, herói! O mundo não vai se salvar enquanto você baba no meu travesseiro.'
+
+< Fit to screen
+> Ajustada à tela
+
+< Pause in background
+> Pausar em segundo plano
+
+< Delete
+> Apagar
+
+< Keep it
+> Manter
+
+< Delete it
+> Apagar mesmo
+
+< Delete this file?  Its name and all its saved games will be lost.
+> Apagar este arquivo? O nome e todos os jogos salvos dele serão perdidos.

@@ -1,0 +1,16 @@
+
+Methods for speeding up quadratic interpolation!!!!!!!!!!!!!
+
+Ax^2 + Bx + C
+
+
+A = (this - last) - (last - beforelast)
+  = this + beforelast - last - last
+B = (last - beforelast)
+C = (last)
+
+calculate this before stretch loop:
+
+current displacement:  Ax^2 + Bx + C
+current step:  Ax + B
+acceleration:  A
