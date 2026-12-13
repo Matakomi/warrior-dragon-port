@@ -493,6 +493,7 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE previous, PWSTR command, int s
     wc.hCursor = LoadCursorW(NULL, IDC_ARROW);
     wc.hbrBackground = GetSysColorBrush(COLOR_BTNFACE);
     wc.lpszClassName = L"WarriorDragonLauncher";
+    wc.hIcon = LoadIconW(wc.hInstance, MAKEINTRESOURCEW(1));      /* app.rc */
     RegisterClassW(&wc);
     rect.left = rect.top = 0;
     rect.right = px(544);

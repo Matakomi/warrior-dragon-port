@@ -939,6 +939,7 @@ uint8 TOPLEVEL LOWOS_CreateScreen(uint8 mode, LOWOS_CBREFRESH *refresh, LOWOS_CB
     wc.hInstance = GetModuleHandle(NULL);
     wc.hCursor = LoadCursor(NULL, IDC_ARROW);
     wc.lpszClassName = "WarriorDragon";
+    wc.hIcon = LoadIconA(wc.hInstance, MAKEINTRESOURCEA(1));      /* app.rc */
     RegisterClassA(&wc);
     size = strstr(g_cmdline, "--size=");
     if (size && sscanf(size + 7, "%dx%d", &width, &height) == 2) {

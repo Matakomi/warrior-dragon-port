@@ -483,6 +483,7 @@ static void run(HWND owner, const WCHAR *title, int width, int height, void (*cr
     wc.hCursor = LoadCursorW(NULL, IDC_ARROW);
     wc.hbrBackground = GetSysColorBrush(COLOR_BTNFACE);
     wc.lpszClassName = L"WarriorDragonOptions";
+    wc.hIcon = LoadIconW(wc.hInstance, MAKEINTRESOURCEW(1));      /* app.rc */
     RegisterClassW(&wc);
     rect.right = px(width);
     rect.bottom = px(height);

@@ -4,6 +4,7 @@
 
 - Gráficos e design: Snake Grunger
 - Programação, música e design: The Hornet
+- Ícone do programa: Lumental (do site do jogo)
 
 Obrigado à Lumental por criar o jogo e por autorizar este port.
 
