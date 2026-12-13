@@ -1,73 +1,84 @@
-# Warrior Dragon — port para Windows
+# Warrior Dragon — Windows port
 
-O RPG **Warrior Dragon**, (c) Lumental 2000, rodando em computadores atuais a
-partir do código-fonte original. **Gratuito: se você pagou por ele, foi vítima
-de golpe.** [Read in English](README.en.md).
+**English** · [Português](README.pt-BR.md)
 
-## Compilar
+The RPG **Warrior Dragon**, (c) Lumental 2000, running on current computers,
+built from the original source code, with Lumental's permission. **It is free:
+if you paid for it, you were scammed.**
 
-1. Instale o Visual C++ Build Tools (2022 ou mais novo).
-2. Rode `build.bat`. O jogo é `build\wdragon.exe`; `build\launcher.exe` escolhe
-   os mods e as opções antes de abrir.
+**Linux and macOS versions are planned for the future.** For now, Windows only.
 
-## Jogar
+## Download
 
-| Ação | Teclado | Controle (padrão Xbox) |
+Get the zip from [Releases](../../releases), extract the folder and run
+`wdragon.exe`. The program is not digitally signed: if Windows warns you, choose
+**More info** and **Run anyway**.
+
+## Build
+
+1. Install the Visual C++ Build Tools (2022 or newer).
+2. Run `build.bat`. The game is `build\wdragon.exe`; `build\launcher.exe` picks
+   mods and options before starting.
+
+## Play
+
+| Action | Keyboard | Gamepad (Xbox layout) |
 |---|---|---|
-| Andar e escolher | Setas, WASD, teclado numérico | direcional ou analógico |
-| Confirmar, falar, abrir menu | Ctrl, Enter, Espaço, Z, E | A, X, Start |
-| Cancelar | Shift, Esc, X, Backspace | B, Y, Back |
+| Walk and choose | Arrows, WASD, number pad | d-pad or stick |
+| Confirm, talk, open menu | Ctrl, Enter, Space, Z, E | A, X, Start |
+| Cancel | Shift, Esc, X, Backspace | B, Y, Back |
 
-`F1` opções, `F5` proporção, `F6` widescreen ou 4:3, `F7` filtro de tela,
-`Alt+Enter` tela cheia, `Alt+F4` sair (não salva sozinho).
+`F1` options, `F5` aspect ratio, `F6` widescreen or 4:3, `F7` screen filter,
+`Alt+Enter` full screen, `Alt+F4` quit (it does not save by itself).
 
-Os saves ficam na pasta do jogo; nada é gravado fora dela.
+Saves stay in the game's folder; nothing is written outside it.
 
-Há três arquivos, um por jogador, com nome de até 12 letras e 5 diários cada um.
-Cada arquivo pode ser continuado, recomeçado, renomeado ou apagado.
+There are three files, one per player, each with a name of up to 12 letters and
+5 logs. A file can be continued, restarted, renamed or deleted.
 
-## O que o port acrescenta
+## What the port adds
 
-O jogo é o mesmo de 2000. O que há de novo pode ser ajustado nas opções:
+The game is the one from 2000. The additions can be set in the options:
 
-- **Vídeo:** janela ou tela cheia, resolução, widescreen até 32:9, filtros
-  (nítido, bloom, linhas de varredura, TV de tubo, monitor, LCD) e clima
-  (desligado por padrão).
-- **Jogabilidade:** velocidade do jogo e do texto, pausa em segundo plano.
-- **Acessibilidade:** daltonismo, menos flashes e tremores, fontes (original,
-  tipo 2, OpenDyslexic, Arial) e cor das caixas de texto.
-- **Idiomas:** inglês e português.
-- Descrição dos itens nas lojas, capítulo e data em cada save, Ctrl e Esc nos
-  menus, opção de carregar o save ao morrer.
+- **Video:** window or full screen, resolution, widescreen up to 32:9, filters
+  (sharp, bloom, scanlines, CRT TV, monitor, LCD) and weather (off by default).
+- **Gameplay:** game and text speed, pause in the background.
+- **Accessibility:** colour blindness aid, fewer flashes and less shaking, fonts
+  (original, type 2, OpenDyslexic, Arial) and text box colour.
+- **Languages:** English and Portuguese.
+- Item descriptions in shops, chapter and date on each save, Ctrl and Esc in the
+  menus, the choice to load your save when you die.
 
 ## Mods
 
-Cada mod é uma subpasta de `mods\`, ao lado do executável. Para ver os nomes e
-ter os originais como modelo:
+Each mod is a folder inside `mods\`, next to the program. To see the names and
+get the originals as templates:
 
 ```powershell
 .\build\wdragon.exe -w --export
 ```
 
-Copie de `build\export\` para `mods\meu-mod\` só o que for mudar.
+Copy from `build\export\` to `mods\my-mod\` only what you are going to change.
 
-- **Imagens** (`png`, `bmp`, `jpg`, `gif`, `tif`): mesmo tamanho da original.
-- **Músicas** (`music_*`) e **efeitos** (`sfx_*`): `wav`, `mp3`, `ogg`, `flac`,
-  `m4a`, `wma`; músicas também em `s3m`.
-- **Mapas:** edite no [Tiled](https://www.mapeditor.org), sem mudar o tamanho,
-  salvando as camadas em CSV.
-- **Traduções:** arquivos UTF-8 em `lang\`.
+- **Images** (`png`, `bmp`, `jpg`, `gif`, `tif`): same size as the original.
+- **Music** (`music_*`) and **sounds** (`sfx_*`): `wav`, `mp3`, `ogg`, `flac`,
+  `m4a`, `wma`; music also in `s3m`.
+- **Maps:** edit them in [Tiled](https://www.mapeditor.org), keeping their size
+  and saving the layers as CSV.
+- **Translations:** UTF-8 files in `lang\`.
 
-`mods.log` diz o que foi carregado.
+`mods.log` says what was loaded.
 
-## Organização
+## Layout
 
-- `src\` — código original, com as mudanças marcadas por `// port:`.
-- `platform\` — código novo de vídeo, som, entrada, menus, tradução e mods.
-- `data\` — dados originais do jogo.
+- `src\` — the original code, with changes marked `// port:`.
+- `platform\` — new code for video, sound, input, menus, translation and mods.
+- `data\` — the original game data.
 
-Limitações: só Windows, 32 bits (x86).
+Current limits: Windows only, 32-bit (x86).
 
-## Licença e créditos
+## Licence and credits
 
-Sem fins comerciais: veja [LICENCA.md](LICENCA.md) e [CREDITOS.md](CREDITOS.md).
+Noncommercial use only: see [LICENSE.md](LICENSE.md), [LICENCA.md](LICENCA.md)
+and [CREDITOS.md](CREDITOS.md). The game data in `data\` belongs to Lumental and
+is included with their permission.
