@@ -1,10 +1,40 @@
-﻿Comprar adaga e upar até level 5 ou 6, andando proximo a cidade e curar indo ao Inn. Guardar dinheiro até comprar a espada curta. guardar dinheiro para escudo de cobre. Salvar após cada batalha.
-Na parte baixa da dungeon há um baú com 100 moedas, pegue-as e volte à cidade e compre umas 5 curas e um reforço. Tentar não gastar cura com inimigos comuns (caso esteja difícil, compre mais), mas é bom ter pelo menos 4 para lutar contra o chefe.
+﻿Guia para iniciantes (PT-BR)
 
-Faça um save separado quando for se aventurar pela caverna.
+    Nota: este guia cobre a base atual do jogo; a versão Redux está planejada para tornar a aventura mais fluida.
 
-Use o reforço contra o chefe e lute, curando quando a vida estiver abaixo de 20. É possivel que precise tentar mais de uma vez pois depende de um pouco de sorte dele errar os ataques e você o acertar mais do que ele te acerta.
+    Início: Compre a adaga logo de cara e evolua lutando perto da cidade. Você pode salvar a qualquer momento e em qualquer lugar; volte ao Inn para se curar quando estiver com metade do HP ou menos.
 
-Basicamente isso: Andar próximo à cidade > Matar os inimigos para acumular XP e ouro > Salvar após cada batalha vencida > Se curar no Inn da cidade quando com metade ou menos vida > Voltar pra matar mais inimigos > Comprar os melhores equipamentos do trader (não comprar equipamento intermediario, comprar somente o melhor) > Quando estiver matando os inimigos da região com 1 ou 2 golpes sem dificuldade, ir para o calabouço, agora levando itens de cura potentes, reforço e enfraquecedor (este só aparece na segunda cidade do jogo).
+    Equipamentos: Não compre itens intermediários (a adaga inicial é a única exceção). Economize direto para os melhores equipamentos do trader na loja da cidade.
 
-O jogo é basicamente isso, mas pretendo fazer a versão Redux, que tornará a aventura mais fluida.
+    Checagem de poder: Só avance para o próximo labirinto quando estiver derrotando os inimigos da região em 1 ou 2 golpes sem aperto.
+
+    Rota do baú (primeiro labirinto): Na parte baixa do primeiro labirinto, pegue o baú com 100 moedas, volte à cidade e compre umas 5 curas e 1 reforço. Evite gastar cura em encontros comuns (se estiver difícil, leve mais, mas garanta pelo menos 4 para o chefe).
+
+    Save de segurança: Como dá para salvar a qualquer hora e em qualquer lugar, crie um save separado antes de se aventurar na caverna do chefe.
+
+    Primeiro chefe: Use o reforço e lute, curando sempre que o HP cair abaixo de 20. Pode levar mais de uma tentativa, já que o combate depende um pouco de sorte na taxa de acerto e esquiva.
+
+Resumo do ciclo (para o jogo todo)
+
+Farmar perto da cidade até matar em 1 ou 2 hits -> Salvar a qualquer hora/lugar -> Curar no Inn (<= 50% HP) -> Economizar para o melhor equipamento -> Avançar para o labirinto com suprimentos
+
+
+Beginner's Guide (EN)
+
+    Note: this guide covers the current base game; the Redux version is planned to make the adventure smoother.
+
+    Start: Buy the dagger right away and level up fighting near town. You can save anytime, anywhere; head back to the Inn to heal when your HP hits half or less.
+
+    Gear: Skip intermediate gear (the starting dagger is the only exception). Save directly for the best equipment from the trader in town.
+
+    Power check: Only move on to the next labyrinth when you can take out local enemies in 1 or 2 hits without trouble.
+
+    Chest route (first labyrinth): In the lower section of the first labyrinth, grab the 100-coin chest, return to town, and buy around 5 heals and 1 buff. Try not to burn heals on regular mobs (bring more if needed, but keep at least 4 for the boss).
+
+    Safety save: Since you can save anytime, anywhere, keep a separate save slot before heading into the boss cavern.
+
+    First boss: Pop the buff and fight, healing whenever HP drops below 20. It may take a few tries, as outcomes depend partly on hit-rate and evasion RNG.
+
+Loop summary (full game)
+
+Grind near town until 1-2 hit KOs -> Save anytime/anywhere -> Heal at the Inn (<= 50% HP) -> Save up for best gear -> Enter the labyrinth stocked up
