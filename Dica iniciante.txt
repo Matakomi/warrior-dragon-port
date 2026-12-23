@@ -1,0 +1,10 @@
+﻿Comprar adaga e upar até level 5 ou 6, andando proximo a cidade e curar indo ao Inn. Guardar dinheiro até comprar a espada curta. guardar dinheiro para escudo de cobre. Salvar após cada batalha.
+Na parte baixa da dungeon há um baú com 100 moedas, pegue-as e volte à cidade e compre umas 5 curas e um reforço. Tentar não gastar cura com inimigos comuns (caso esteja difícil, compre mais), mas é bom ter pelo menos 4 para lutar contra o chefe.
+
+Faça um save separado quando for se aventurar pela caverna.
+
+Use o reforço contra o chefe e lute, curando quando a vida estiver abaixo de 20. É possivel que precise tentar mais de uma vez pois depende de um pouco de sorte dele errar os ataques e você o acertar mais do que ele te acerta.
+
+Basicamente isso: Andar próximo à cidade > Matar os inimigos para acumular XP e ouro > Salvar após cada batalha vencida > Se curar no Inn da cidade quando com metade ou menos vida > Voltar pra matar mais inimigos > Comprar os melhores equipamentos do trader (não comprar equipamento intermediario, comprar somente o melhor) > Quando estiver matando os inimigos da região com 1 ou 2 golpes sem dificuldade, ir para o calabouço, agora levando itens de cura potentes, reforço e enfraquecedor (este só aparece na segunda cidade do jogo).
+
+O jogo é basicamente isso, mas pretendo fazer a versão Redux, que tornará a aventura mais fluida.
