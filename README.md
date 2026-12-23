@@ -29,7 +29,10 @@ Get the zip from [Releases](../../releases), extract the folder and run
 | Cancel | Shift, Esc, X, Backspace | B, Y, Back |
 
 `F1` options, `F5` aspect ratio, `F6` widescreen or 4:3, `F7` screen filter,
-`Alt+Enter` full screen, `Alt+F4` quit (it does not save by itself).
+`Alt+Enter` full screen.
+
+To quit, choose **Quit** on the title screen; during the game, the pause menu
+has **Main menu**, which takes you there. The game does not save by itself.
 
 Saves stay in the game's folder; nothing is written outside it.
 

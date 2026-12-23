@@ -30,7 +30,10 @@ escolha **Mais informações** e **Executar assim mesmo**.
 | Cancelar | Shift, Esc, X, Backspace | B, Y, Back |
 
 `F1` opções, `F5` proporção, `F6` widescreen ou 4:3, `F7` filtro de tela,
-`Alt+Enter` tela cheia, `Alt+F4` sair (não salva sozinho).
+`Alt+Enter` tela cheia.
+
+Para sair, escolha **Sair** na tela inicial; durante o jogo, o menu de pausa tem
+**Menu principal**, que leva até ela. O jogo não salva sozinho.
 
 Os saves ficam na pasta do jogo; nada é gravado fora dela.
 
